@@ -1,0 +1,124 @@
+/* Reset & base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: linear-gradient(180deg, #ffe5ec 0%, #fff0f3 100%);
+    color: #2f2f2f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 840px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 20px; /* ⬅️ bo góc rõ hơn */
+    padding: 36px; /* ⬅️ rộng rãi hơn */
+    box-shadow: 0 10px 32px rgba(255, 77, 109, 0.18); /* 🍉 shadow mạnh hơn */
+    border: 1px solid rgba(255, 77, 109, 0.25);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 38px rgba(255, 77, 109, 0.25);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #ff4d6d;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #ff6b81;
+    margin-bottom: 22px;
+}
+
+.form-group { margin-bottom: 20px; }
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #e63946;
+    font-size: 1rem;
+    letter-spacing: 0.3px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 180px;
+    padding: 14px 16px;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: 16px; /* ⬅️ bo cong mềm mại hơn */
+    border: 2px solid #ffb3c1;
+    resize: vertical;
+    transition: box-shadow .2s ease, border-color .2s ease, transform .2s ease;
+    background: #fff7f9;
+}
+
+textarea::placeholder { color: #ff8fa3; }
+
+textarea:focus {
+    outline: none;
+    border-color: #ff4d6d;
+    box-shadow: 0 0 12px rgba(255, 77, 109, 0.3);
+    transform: scale(1.01); /* ⬅️ nhỏ nhưng tạo cảm giác phản hồi */
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.btn {
+    background: linear-gradient(135deg, #ff4d6d 0%, #ff6b81 100%);
+    color: #fff;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 50px; /* ⬅️ bo tròn dạng “pill” */
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 1.05rem;
+    transition: transform .1s ease, background .2s ease, box-shadow .2s ease;
+    box-shadow: 0 6px 14px rgba(255, 77, 109, 0.3);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ff6b81 0%, #ff4d6d 100%);
+    box-shadow: 0 8px 20px rgba(255, 77, 109, 0.4);
+}
+.btn:active {
+    transform: scale(0.98);
+}
+
+.hint {
+    margin-top: 18px;
+    text-align: center;
+    color: #ff8fa3;
+    font-size: 0.95rem;
+    letter-spacing: 0.2px;
+}
+
+@media (max-width: 520px) {
+    .card { padding: 22px; border-radius: 16px; }
+    textarea { min-height: 140px; }
+    .btn { padding: 12px 20px; }
+}
